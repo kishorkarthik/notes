@@ -1,22 +1,23 @@
 # Notes Reloaded!
 
-## [kishorkarthik/machine-setup](https://github.com/kishorkarthik/machine-setup)
+### [kishorkarthik/machine-setup](https://github.com/kishorkarthik/machine-setup)
 - Installed Microsoft [PowerToys](https://github.com/microsoft/PowerToys) on Windows 11, mainly for better window management through FancyZones and Workspaces. I downloaded the architecture-specific `.exe` from the official GitHub Releases page and ran it. PowerToys now lives in the system tray, and its dashboard is where I toggle individual utilities and manage updates.
 
-## [kishorkarthik/commit-assist](https://github.com/kishorkarthik/commit-assist)
+### [kishorkarthik/commit-assist](https://github.com/kishorkarthik/commit-assist)
 - Added a secrets pre-check, with unit tests, that catches potential secrets before they get committed.
 
-## [kishorkarthik/web](https://github.com/kishorkarthik/web)
+### [kishorkarthik/web](https://github.com/kishorkarthik/web)
 - Started a new repository for a web catalog and scaffolded the initial starter slice. I also set up GitHub Actions workflows for deployment and refined the portfolio index layout and filtering.
 
-## [kishorkarthik/agent-scripts](https://github.com/kishorkarthik/agent-scripts)
+### [kishorkarthik/agent-scripts](https://github.com/kishorkarthik/agent-scripts)
 - Integrated a frontend-design skill into agent-scripts.
 
-## [kishorkarthik/zettelkasten]() - `note: private repo`
+### [kishorkarthik/zettelkasten]() 
+- *note: private repo*
 - Explored "[Obsidian: The Thinking Person's Set Up (FULL SET UP)](https://www.youtube.com/watch?v=Aded2v7_vag)" and used it to build an Obsidian vault that works across desktop and Android. Version control runs through Git, using the Git plugin and GitSync.
 - Adopted a bottom-up approach to building knowledge. Instead of starting with predefined categories, I begin with individual observations and atomic notes, let connections emerge on their own, and gradually grow larger ideas from them.
 
-## YouTube
+### YouTube
 
 Videos that grabbed my attention, summarized by Gemini with the timestamps and quotes that matter.
 
